@@ -26,6 +26,7 @@
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/GREENSOUL241/leetcode-test/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/GREENSOUL241/leetcode-test/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0136-single-number](https://github.com/GREENSOUL241/leetcode-test/tree/master/0136-single-number) |
+| [0169-majority-element](https://github.com/GREENSOUL241/leetcode-test/tree/master/0169-majority-element) |
 | [0268-missing-number](https://github.com/GREENSOUL241/leetcode-test/tree/master/0268-missing-number) |
 ## String
 |  |
@@ -53,6 +54,7 @@
 | [0013-roman-to-integer](https://github.com/GREENSOUL241/leetcode-test/tree/master/0013-roman-to-integer) |
 | [0141-linked-list-cycle](https://github.com/GREENSOUL241/leetcode-test/tree/master/0141-linked-list-cycle) |
 | [0160-intersection-of-two-linked-lists](https://github.com/GREENSOUL241/leetcode-test/tree/master/0160-intersection-of-two-linked-lists) |
+| [0169-majority-element](https://github.com/GREENSOUL241/leetcode-test/tree/master/0169-majority-element) |
 | [0202-happy-number](https://github.com/GREENSOUL241/leetcode-test/tree/master/0202-happy-number) |
 | [0268-missing-number](https://github.com/GREENSOUL241/leetcode-test/tree/master/0268-missing-number) |
 ## Stack
@@ -126,6 +128,7 @@
 | [0015-3sum](https://github.com/GREENSOUL241/leetcode-test/tree/master/0015-3sum) |
 | [0018-4sum](https://github.com/GREENSOUL241/leetcode-test/tree/master/0018-4sum) |
 | [0088-merge-sorted-array](https://github.com/GREENSOUL241/leetcode-test/tree/master/0088-merge-sorted-array) |
+| [0169-majority-element](https://github.com/GREENSOUL241/leetcode-test/tree/master/0169-majority-element) |
 | [0268-missing-number](https://github.com/GREENSOUL241/leetcode-test/tree/master/0268-missing-number) |
 ## Tree
 |  |
@@ -172,6 +175,7 @@
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/GREENSOUL241/leetcode-test/tree/master/0004-median-of-two-sorted-arrays) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/GREENSOUL241/leetcode-test/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
+| [0169-majority-element](https://github.com/GREENSOUL241/leetcode-test/tree/master/0169-majority-element) |
 ## Binary Search Tree
 |  |
 | ------- |
@@ -189,4 +193,12 @@
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/GREENSOUL241/leetcode-test/tree/master/0005-longest-palindromic-substring) |
+## Counting
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/GREENSOUL241/leetcode-test/tree/master/0169-majority-element) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/GREENSOUL241/leetcode-test/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
