@@ -33,6 +33,7 @@
 | [0219-contains-duplicate-ii](https://github.com/GREENSOUL241/leetcode-test/tree/master/0219-contains-duplicate-ii) |
 | [0268-missing-number](https://github.com/GREENSOUL241/leetcode-test/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/GREENSOUL241/leetcode-test/tree/master/0283-move-zeroes) |
+| [0414-third-maximum-number](https://github.com/GREENSOUL241/leetcode-test/tree/master/0414-third-maximum-number) |
 ## String
 |  |
 | ------- |
@@ -146,6 +147,7 @@
 | [0217-contains-duplicate](https://github.com/GREENSOUL241/leetcode-test/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/GREENSOUL241/leetcode-test/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/GREENSOUL241/leetcode-test/tree/master/0268-missing-number) |
+| [0414-third-maximum-number](https://github.com/GREENSOUL241/leetcode-test/tree/master/0414-third-maximum-number) |
 ## Tree
 |  |
 | ------- |
