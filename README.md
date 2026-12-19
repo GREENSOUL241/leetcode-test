@@ -12,6 +12,7 @@
 | [0067-add-binary](https://github.com/GREENSOUL241/leetcode-test/tree/master/0067-add-binary) |
 | [0070-climbing-stairs](https://github.com/GREENSOUL241/leetcode-test/tree/master/0070-climbing-stairs) |
 | [0168-excel-sheet-column-title](https://github.com/GREENSOUL241/leetcode-test/tree/master/0168-excel-sheet-column-title) |
+| [0171-excel-sheet-column-number](https://github.com/GREENSOUL241/leetcode-test/tree/master/0171-excel-sheet-column-number) |
 | [0202-happy-number](https://github.com/GREENSOUL241/leetcode-test/tree/master/0202-happy-number) |
 | [0268-missing-number](https://github.com/GREENSOUL241/leetcode-test/tree/master/0268-missing-number) |
 ## Array
@@ -51,6 +52,7 @@
 | [0067-add-binary](https://github.com/GREENSOUL241/leetcode-test/tree/master/0067-add-binary) |
 | [0125-valid-palindrome](https://github.com/GREENSOUL241/leetcode-test/tree/master/0125-valid-palindrome) |
 | [0168-excel-sheet-column-title](https://github.com/GREENSOUL241/leetcode-test/tree/master/0168-excel-sheet-column-title) |
+| [0171-excel-sheet-column-number](https://github.com/GREENSOUL241/leetcode-test/tree/master/0171-excel-sheet-column-number) |
 | [0242-valid-anagram](https://github.com/GREENSOUL241/leetcode-test/tree/master/0242-valid-anagram) |
 | [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/GREENSOUL241/leetcode-test/tree/master/1190-reverse-substrings-between-each-pair-of-parentheses) |
 ## Trie
