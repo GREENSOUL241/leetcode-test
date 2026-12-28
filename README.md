@@ -9,6 +9,7 @@
 | [0009-palindrome-number](https://github.com/GREENSOUL241/leetcode-test/tree/master/0009-palindrome-number) |
 | [0012-integer-to-roman](https://github.com/GREENSOUL241/leetcode-test/tree/master/0012-integer-to-roman) |
 | [0013-roman-to-integer](https://github.com/GREENSOUL241/leetcode-test/tree/master/0013-roman-to-integer) |
+| [0029-divide-two-integers](https://github.com/GREENSOUL241/leetcode-test/tree/master/0029-divide-two-integers) |
 | [0067-add-binary](https://github.com/GREENSOUL241/leetcode-test/tree/master/0067-add-binary) |
 | [0070-climbing-stairs](https://github.com/GREENSOUL241/leetcode-test/tree/master/0070-climbing-stairs) |
 | [0168-excel-sheet-column-title](https://github.com/GREENSOUL241/leetcode-test/tree/master/0168-excel-sheet-column-title) |
@@ -131,6 +132,7 @@
 ## Bit Manipulation
 |  |
 | ------- |
+| [0029-divide-two-integers](https://github.com/GREENSOUL241/leetcode-test/tree/master/0029-divide-two-integers) |
 | [0067-add-binary](https://github.com/GREENSOUL241/leetcode-test/tree/master/0067-add-binary) |
 | [0136-single-number](https://github.com/GREENSOUL241/leetcode-test/tree/master/0136-single-number) |
 | [0268-missing-number](https://github.com/GREENSOUL241/leetcode-test/tree/master/0268-missing-number) |
